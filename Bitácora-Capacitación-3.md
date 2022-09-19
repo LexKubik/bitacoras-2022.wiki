@@ -3,4 +3,4 @@ La capacitación nos permitió entender de buena manera cómo funcionaba el cód
 El único problema que enfrentamos fue que inicialmente mapeamos al revés el joystick con el movimiento de la ruedas, pero fue rápidamente solucionado.
 Luego, hicimos un test de manejo, y nuestro Duckiebot logró superar todos los obstáculos sin mayor problema.
 
---->agregar link al código
+[Código del desafío, subido al repositorio](https://github.com/LexKubik/desafios_2022/blob/main/src/Cap3_E7.py)
