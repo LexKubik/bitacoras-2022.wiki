@@ -1,0 +1,3 @@
+El objetivo de la Capacitación 5 (20 de septiembre, 2022) era en primer lugar, calibrar la cámara del Duckiebot, y luego hacer un programa que detectara patitos y la distancia del pato a la cámara. Además, debíamos terminar el desafío de la [Capacitación 4.](https://github.com/LexKubik/bitacoras-2022/wiki/Bit%C3%A1cora-Capacitaci%C3%B3n-4)
+El proceso de calibrar la cámara fue algo demoroso pues inicialmente lo estabamos haciendo por Wifi, y al cambiar a ethernet tuvimos que hacer todo de nuevo.
+Luego, terminamos el desafío de la Capacitación 4, pero esto nos tomó todo el tiempo que teníamos, por lo que no pudimos comenzar el desafío de la Capacitación 5.
