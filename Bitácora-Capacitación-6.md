@@ -3,3 +3,6 @@ Utilizando lo logrado en la Capacitación 4, y calculando la distancia real a un
 Además, pudimos comenzar el desafío de la Capacitación 6. Empezamos un [programa](https://github.com/LexKubik/desafios_2022/blob/main/src/Cap6_Joy.py) que se suscribe al joystick y publica en el tópico de posibles comandos, y un [programa](https://github.com/LexKubik/desafios_2022/blob/main/src/Cap6_Controller.py) que se suscribe al los posibles comandos y a la posición de los patos.
 
 Las mayores dificultades en estos desafíos fueron que aun no nos hemos familiarizado completamente con la sintaxis, tanto de ROS, como los comandos en la terminal, lo cual hace que los desafíos tomen más tiempo. También, cómo funciona subscribirse y publicar en tópicos (específicamente, cómo esto se traduce en la sintaxis de python) aun no es del todo claro.
+
+
+Nota: los links llevan a las versiones actualizadas de los programas, las versiones mencionadas en esta bitácora se pueden ver en el [historial](https://github.com/LexKubik/desafios_2022/commits/main/src) de los códigos.
